@@ -5,7 +5,8 @@
 Backend engineer with 3+ years of experience building software that solves real problems. I’ve built and deployed SaaS products, automation systems, and REST APIs using Python, Django, FastAPI, and PostgreSQL, working with clients and shipping in public.
 
 #### Currently
-* Finishing up [CodifyLive](https://github.com/fulanii/codify-live-backend)
+<!-- * Finishing up [CodifyLive](https://github.com/fulanii/codify-live-backend)-->
+* Working on [Backend Projects](https://github.com/fulanii/backend-projects)
 * Working on [Data Structures and Algorithms](https://github.com/fulanii/dsa)
 * Working on [AWS Certified Solutions Architect - Associate](https://github.com/fulanii/aws-saa)
 * Running [Flow Theory AI](https://www.flowtheoryai.com/) where I build backend systems and automations for clients
